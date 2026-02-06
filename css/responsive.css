@@ -1,0 +1,3 @@
+@media(max-width:600px){
+.forecast{flex-direction:column;align-items:center;}
+}
